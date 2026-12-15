@@ -1,0 +1,2 @@
+# GROUP-6-DISCUSSION
+Practicing C
